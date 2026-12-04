@@ -67,7 +67,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 
 - Added/edited the following custom patches: 
-   - `SOS - Merged Patches FOMOD`  
+   - `SOS - Merged Patches FOMOD`
+   - `SOS - Forms of Order`  
    - `Hoody Tweaks` - Thanks, [Hoody](https://www.nexusmods.com/profile/missionx2000)!  
    - `JOJ - MCM and INI Settings`  
    - `ENB Presets and DLSS 5 - Setup Instructions`  
