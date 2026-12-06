@@ -53,6 +53,11 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [OBody Next Generation - Yet Another Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/171188)  
 [The New Gentleman](https://www.nexusmods.com/skyrimspecialedition/mods/104215)  
 [Sanguine's Trade - An Economy Mod](https://www.nexusmods.com/skyrimspecialedition/mods/185788) - Thanks, [Juntii](https://www.nexusmods.com/profile/Juntii)!  
+[Cloaks and Capes - FSMP - XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/2019)  
+[Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
+[Improved Camera SE](https://www.nexusmods.com/skyrimspecialedition/mods/93962)  
+[OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/98163)  
+[PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
 
 ---
 
@@ -61,14 +66,18 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
 [(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
 [(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
+[Improved Camera - Sacrosanct patch](https://www.nexusmods.com/skyrimspecialedition/mods/114274)  
+[OStim Standalone Improved Camera Configuration](https://www.nexusmods.com/skyrimspecialedition/mods/118089)  
 
 ---
 
 ## Tweaks
 
 - Added/edited the following custom patches: 
-   - `SOS - Merged Patches FOMOD`
+   - `SOS - Merged Patches FOMOD`  
    - `SOS - Forms of Order`  
+   - `SOS - Dragon Script Patches` - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
+   - `SOS - Improved Camera OStim Patch`  
    - `Hoody Tweaks` - Thanks, [Hoody](https://www.nexusmods.com/profile/missionx2000)!  
    - `JOJ - MCM and INI Settings`  
    - `ENB Presets and DLSS 5 - Setup Instructions`  
@@ -80,6 +89,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Synthesis Output`  
 
 ---
+
 
 # JOJ 8.2.0 (Updated - 11.16.2026)
 
