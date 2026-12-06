@@ -11,7 +11,6 @@ import { ModlistSlug } from '@/types/modlist';
 
 const sharedSexLabAliases: Record<string, string> = {
   'SexLab Framework': 'SexLab Framework SE / AE v166b',
-  'SexLab Framework P+': 'SexLab Framework PPLUS v2.15.6 (AE 1.6.1170)',
   'Creature Framework': 'CreatureFrameworkV3-2A',
   'Sexlab Framework Sound Replacer AIO': 'SexLab Framework Sound Replacer (AIO)',
 
@@ -54,16 +53,17 @@ const sharedSexLabAliases: Record<string, string> = {
 
   'The Book Of Sex': 'The Book Of Sex SE v1.1.7z',
 
-  "Billyy's SLAL Animations 10.0": 'SLAL Billyy Animations v10.0 SE',
-  'FlufyFox SLAL': 'FlufyFox SLAL Pack – Creature',
-  'FlufyFox SLAL Human': 'FlufyFox SLAL Pack – Human',
+  "Billyy's SLAL Animations 10.9": 'SLAL Billyy Animations v10.9 SE',
+  "Billyy's SLAL Animations 10.9 - P+ Patch": 'SLSB Billyy Animations v10.9 Patch for P+ users',
+  'FlufyFox SLAL': 'FlufyFox SLAL Pack – Creature 3.7',
+  'FlufyFox SLAL Human': 'FlufyFox SLAL Pack – Human 3.6.2',
   'SLAL Animations by Leito v1.6': 'SLAL - Animations By Leito - 9/12/16 1.6',
   'SLAL SE Creature Animations by Sailing Rebel': 'SLAL SE Creature Animations by Sailing Rebel (SRB) v03.0',
   'KomAnim': 'KomAnim T2 AIO (SE 323616c)',
   'DF Spank SLAL mini': 'DF Spank – SLAL Mini Pack (SE)',
 
   'Sexlab Fill Her Up Baka Edition': 'Fill Her Up – Baka Edition',
-  'Automated SLSB Conversions 0.9d': 'Automated SLSB Conversions v0.9d HF',
+  'OStrands - Creature Support Patch': 'OStrands – Creature Support Patch 0.8.0.2',
   'SexLab Sex Sound': 'SexLab Sex Sound 0.13.0',
 };
 
