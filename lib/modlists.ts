@@ -68,11 +68,11 @@ export const modlists: ModlistMeta[] = [
     },
     pluginCounts: {
       main: {
-        all: { active: 3761, total: 3761 },
+        all: { active: 3764, total: 3764 },
         esms: { active: 55, total: 55 },
         esps: { active: 190, total: 190 },
         esmsPlusEsps: { active: 245, total: 245 },
-        esls: { active: 3516, total: 3516 },
+        esls: { active: 3519, total: 3519 },
       },
     },
   },
@@ -118,11 +118,11 @@ export const modlists: ModlistMeta[] = [
     },
     pluginCounts: {
       main: {
-        all: { active: 3806, total: 3806 },
+        all: { active: 3809, total: 3809 },
         esms: { active: 64, total: 64 },
         esps: { active: 186, total: 186 },
         esmsPlusEsps: { active: 250, total: 250 },
-        esls: { active: 3556, total: 3556 },
+        esls: { active: 3559, total: 3559 },
       },
     },
   },
@@ -143,11 +143,11 @@ export const modlists: ModlistMeta[] = [
     },
     pluginCounts: {
       main: {
-        all: { active: 1459, total: 1459 },
+        all: { active: 1462, total: 1462 },
         esms: { active: 30, total: 30 },
         esps: { active: 53, total: 53 },
         esmsPlusEsps: { active: 83, total: 83 },
-        esls: { active: 1376, total: 1376 },
+        esls: { active: 1379, total: 1379 },
       },
     },
   },
