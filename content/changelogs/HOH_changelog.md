@@ -71,7 +71,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 
 - Added/edited the following custom patches: 
-   - `SOS - Merged Patches FOMOD` - Fixed the Arbiter's Helmet enchantment text - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
+   - `SOS - Merged Patches FOMOD`  
    - `SOS - Forms of Order`  
    - `SOS - Dragon Script Patches` - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
    - `SOS - Improved Camera OStim Patch`  
