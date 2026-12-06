@@ -16,6 +16,90 @@ Save compatibility depends on **which number changes** between releases.
   Examples: `4.2.0 → 4.2.1`, `5.1.0 → 5.1.1`  
   Bug fixes, tuning, or minor adjustments. **Safe to update mid-save.**
 
+# MOM 4.2.0 (Updated - 12.06.2026)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+[Sonders Keyword Distribution Resources](https://www.nexusmods.com/skyrimspecialedition/mods/93995)  
+[Kauz ENB](https://www.nexusmods.com/skyrimspecialedition/mods/111431)  
+[Cabbage ENB for NAT 3 Weather](https://www.nexusmods.com/skyrimspecialedition/mods/103042)  
+[Silent Horizons 2 - Shader Core](https://www.nexusmods.com/skyrimspecialedition/mods/101696)  
+[KiLoader for Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/99404)  
+[ENB Extender and Helper Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/99406)  
+[OStrands - Procedural Fluid for OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/195115)  
+[OStrands - Creature Support Patch for SexLab/OCreatures](https://www.loverslab.com/files/file/52392-ostrands-creature-support-patch-for-sexlabocreatures/) - Requires new manual download from [MOM Manual Downloads](https://www.themoddingbordello.com/modlists/mom/manual-downloads)  
+[SLSB_Billyy_Animations v10.9 Patch for P+ users](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-12-4/) - Requires new manual download from [MOM Manual Downloads](https://www.themoddingbordello.com/modlists/mom/manual-downloads)  
+[First Person Interactions](https://www.nexusmods.com/skyrimspecialedition/mods/123129)  
+
+---
+
+## Updates
+
+[Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)  
+[Effects 11](https://www.nexusmods.com/skyrimspecialedition/mods/192760)  
+[Skylighting - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/139352)  
+[Screen Space Global Illumination (SSGI) - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/130375)  
+[Terrain Variation - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/148123)  
+[Hair Specular - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/149011)  
+[Grass Optimizations - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/188628)  
+[Wetness Effects - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/112739)  
+[Shadow Scene Node Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/193863)  
+[AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786)  
+[Deadly Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/23723)  
+[Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
+[Cloaks and Capes - FSMP - XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/2019)  
+[Improved Camera SE](https://www.nexusmods.com/skyrimspecialedition/mods/93962)  
+[PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
+[Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303)  
+[Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691)  
+[OBody Next Generation](https://www.nexusmods.com/skyrimspecialedition/mods/77016)  
+[OBody Next Generation - Yet Another Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/171188)  
+[The New Gentleman](https://www.nexusmods.com/skyrimspecialedition/mods/104215)  
+[Sanguine's Trade - An Economy Mod](https://www.nexusmods.com/skyrimspecialedition/mods/185788) - Thanks, [Juntii](https://www.nexusmods.com/profile/Juntii)!  
+[SL Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/164162)  
+[SexLab Framework PPLUS - V2.19.0-dev.2](https://github.com/crajjjj/SexLabpp/releases/tag/v2.19.0-dev.2)  
+[Automated SLSB Conversions 1.0](https://www.loverslab.com/files/file/25318-sexlab-p/)  
+[SLAL_Billyy_Animations v10.9 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-12-4/) - Requires new manual download from [MOM Manual Downloads](https://www.themoddingbordello.com/modlists/mom/manual-downloads)  
+[FlufyFox SLAL Pack 3.7](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/) - Requires new manual download from [MOM Manual Downloads](https://www.themoddingbordello.com/modlists/mom/manual-downloads)  
+[FlufyFox SLAL Human 3.6.2](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/) - Requires new manual download from [MOM Manual Downloads](https://www.themoddingbordello.com/modlists/mom/manual-downloads)  
+
+---
+
+## Removals 
+
+[(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
+[(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
+[(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
+[Improved Camera - Sacrosanct patch](https://www.nexusmods.com/skyrimspecialedition/mods/114274)  
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches: 
+   - `SOS - Merged Patches FOMOD` - Fixed the Arbiter's Helmet enchantment text - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
+   - `SOS - Forms of Order`  
+   - `SOS - Dragon Script Patches` - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
+   - `SOS - FMR & FHU PPLUS Futa Script Patch` - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
+   - `SOS - FlufyFox SLSB Conversion` - Thanks, JMJ!  
+   - `Hoody Tweaks` - Thanks, [Hoody](https://www.nexusmods.com/profile/missionx2000)!  
+   - `MOM - MCM and INI Settings`  
+   - `ENB Presets and DLSS 5 - Setup Instructions`  
+   - `DLSS 5 AIO - RTX 50 Series`  
+   - `DLSS 5 AIO - RTX 20 30 40 Series`  
+- Removed the following custom patches:
+   - NONE
+- Regenerated the following outputs:
+   - `MOM - Synthesis Output`  
+   - `MOM - Pandora Output`  
+
+---
+
 # MOM 4.1.0 (Updated - 11.16.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  

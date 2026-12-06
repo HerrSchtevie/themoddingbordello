@@ -16,7 +16,7 @@ Save compatibility depends on **which number changes** between releases.
   Examples: `4.2.0 → 4.2.1`, `5.1.0 → 5.1.1`  
   Bug fixes, tuning, or minor adjustments. **Safe to update mid-save.**
 
-# JOJ 8.3.0 (WORK IN PROGRESS)
+# JOJ 8.3.0 (Updated - 12.06.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -31,6 +31,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Silent Horizons 2 - Shader Core](https://www.nexusmods.com/skyrimspecialedition/mods/101696)  
 [KiLoader for Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/99404)  
 [ENB Extender and Helper Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/99406)  
+[First Person Interactions](https://www.nexusmods.com/skyrimspecialedition/mods/123129)  
 
 ---
 
@@ -74,7 +75,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 
 - Added/edited the following custom patches: 
-   - `SOS - Merged Patches FOMOD`  
+   - `SOS - Merged Patches FOMOD` - Fixed the Arbiter's Helmet enchantment text - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
    - `SOS - Forms of Order`  
    - `SOS - Dragon Script Patches` - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
    - `SOS - Improved Camera OStim Patch`  
@@ -89,7 +90,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Synthesis Output`  
 
 ---
-
 
 # JOJ 8.2.0 (Updated - 11.16.2026)
 

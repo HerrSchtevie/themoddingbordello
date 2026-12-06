@@ -16,7 +16,7 @@ Save compatibility depends on **which number changes** between releases.
   Examples: `4.2.0 → 4.2.1`, `5.1.0 → 5.1.1`  
   Bug fixes, tuning, or minor adjustments. **Safe to update mid-save.**
 
-# TOT 6.2.0 (WORK IN PROGRESS)
+# TOT 6.2.0 (Updated - 12.06.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -31,6 +31,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Silent Horizons 2 - Shader Core](https://www.nexusmods.com/skyrimspecialedition/mods/101696)  
 [KiLoader for Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/99404)  
 [ENB Extender and Helper Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/99406)  
+[First Person Interactions](https://www.nexusmods.com/skyrimspecialedition/mods/123129)  
 
 ---
 
@@ -51,6 +52,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691)  
 [OBody Next Generation](https://www.nexusmods.com/skyrimspecialedition/mods/77016)  
 [OBody Next Generation - Yet Another Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/171188)  
+[Cloaks and Capes - FSMP - XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/2019)  
+[Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
+[Improved Camera SE](https://www.nexusmods.com/skyrimspecialedition/mods/93962)  
 
 ---
 
@@ -59,14 +63,16 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
 [(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
 [(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
+[Improved Camera - Sacrosanct patch](https://www.nexusmods.com/skyrimspecialedition/mods/114274)  
 
 ---
 
 ## Tweaks
 
 - Added/edited the following custom patches: 
-   - `SOS - Merged Patches FOMOD`  
+   - `SOS - Merged Patches FOMOD` - Fixed the Arbiter's Helmet enchantment text - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
    - `SOS - Forms of Order`  
+   - `SOS - Dragon Script Patches` - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
    - `Hoody Tweaks` - Thanks, [Hoody](https://www.nexusmods.com/profile/missionx2000)!  
    - `TOT - MCM and INI Settings`  
    - `ENB Presets and DLSS 5 - Setup Instructions`  

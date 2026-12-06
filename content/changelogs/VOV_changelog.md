@@ -16,6 +16,67 @@ Save compatibility depends on **which number changes** between releases.
   Examples: `4.2.0 → 4.2.1`, `5.1.0 → 5.1.1`  
   Bug fixes, tuning, or minor adjustments. **Safe to update mid-save.**
 
+# VOV 3.2.0 (Updated - 12.06.2026)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+[Sonders Keyword Distribution Resources](https://www.nexusmods.com/skyrimspecialedition/mods/93995)  
+[Kauz ENB](https://www.nexusmods.com/skyrimspecialedition/mods/111431)  
+[Cabbage ENB for NAT 3 Weather](https://www.nexusmods.com/skyrimspecialedition/mods/103042)  
+[Silent Horizons 2 - Shader Core](https://www.nexusmods.com/skyrimspecialedition/mods/101696)  
+[KiLoader for Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/99404)  
+[ENB Extender and Helper Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/99406)  
+[First Person Interactions](https://www.nexusmods.com/skyrimspecialedition/mods/123129)  
+
+---
+
+## Updates
+
+[Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)  
+[Effects 11](https://www.nexusmods.com/skyrimspecialedition/mods/192760)  
+[Skylighting - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/139352)  
+[Screen Space Global Illumination (SSGI) - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/130375)  
+[Terrain Variation - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/148123)  
+[Hair Specular - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/149011)  
+[Grass Optimizations - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/188628)  
+[Wetness Effects - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/112739)  
+[Shadow Scene Node Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/193863)  
+[AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786)  
+[OBody Next Generation](https://www.nexusmods.com/skyrimspecialedition/mods/77016)  
+[OBody Next Generation - Yet Another Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/171188)  
+[The New Gentleman](https://www.nexusmods.com/skyrimspecialedition/mods/104215)  
+[Improved Camera SE](https://www.nexusmods.com/skyrimspecialedition/mods/93962)  
+[OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/98163)  
+[PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
+
+---
+
+## Removals 
+
+[OStim Standalone Improved Camera Configuration](https://www.nexusmods.com/skyrimspecialedition/mods/118089)  
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches: 
+   - `SOS - Improved Camera OStim Patch`  
+   - `VOV - MCM and INI Settings`  
+   - `ENB Presets and DLSS 5 - Setup Instructions`  
+   - `DLSS 5 AIO - RTX 50 Series`  
+   - `DLSS 5 AIO - RTX 20 30 40 Series`  
+- Removed the following custom patches:
+   - NONE
+- Regenerated the following outputs:
+   - NONE
+
+---
+
 # VOV 3.1.0 (Updated - 11.16.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
