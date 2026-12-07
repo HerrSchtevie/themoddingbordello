@@ -25,7 +25,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-[Improved Camera SE](https://www.nexusmods.com/skyrimspecialedition/mods/93962) - Fixes the manual download for the 2.0 build. Thanks, [TwistedModding](https://next.nexusmods.com/profile/TwistedModding?gameId=1704)!  
+[Improved Camera SE](https://www.nexusmods.com/skyrimspecialedition/mods/93962) - Fixes the manual download for the 2.0 build.  
 
 ---
 
