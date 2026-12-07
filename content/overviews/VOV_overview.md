@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/8d4ed38a-d18a-4b42-92ec-0d19b1c2a9f9">
 </p>
 
-<p class="stat-line"><strong>167</strong> GB DOWNLOAD · <strong>258</strong> GB INSTALLED · FULLY AUTOMATED VIA WABBAJACK</p>
+<p class="stat-line"><strong>166</strong> GB DOWNLOAD · <strong>259</strong> GB INSTALLED · FULLY AUTOMATED VIA WABBAJACK</p>
 
 **Visions of Vaermina (VOV)** is the visual foundation of Herr Schtevie's modlists, designed for players who want a stunning baseline to build their own experience.
 

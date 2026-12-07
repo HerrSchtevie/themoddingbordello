@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/ba19dd35-9a47-47a6-92e3-d97666541411">
 </p>
 
-<p class="stat-line"><strong>293</strong> GB DOWNLOAD · <strong>573</strong> GB INSTALLED · FULLY AUTOMATED VIA WABBAJACK</p>
+<p class="stat-line"><strong>294</strong> GB DOWNLOAD · <strong>573</strong> GB INSTALLED · FULLY AUTOMATED VIA WABBAJACK</p>
 
 ## IMPORTANT
 
@@ -139,7 +139,7 @@ HOH ships one profile, built on Community Shaders. The Minimum column assumes yo
 | **Pagefile**  | 40GB                                                 | 40GB                                                 |
 | **Storage**   | Internal SATA SSD                                    | NVMe M.2 SSD                                         |
 | **GPU**       | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)      | NVIDIA RTX 4070 / AMD RX 7700 XT (12 GB VRAM)        |
-| **Disk Space**| ~293GB Download / ~573GB Installed / ~866GB Total    | ~293GB Download / ~573GB Installed / ~866GB Total    |
+| **Disk Space**| ~294GB Download / ~573GB Installed / ~867GB Total    | ~294GB Download / ~573GB Installed / ~867GB Total    |
 
 A 6 GB card can still get there at 1080p with every step in the Performance Tuning guide applied, but that is Rule 11 territory and no support is promised.
 
@@ -227,7 +227,7 @@ Before you begin, make sure you meet the following **hard requirements**:
    - Click on **Hymns of Hircine**.
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives. Select the `\downloaded mods` directory from step 3.  
-       Requires approximately **293 GB of free space**.
+       Requires approximately **294 GB of free space**.
      - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\HOH` directory in the `\modlists` folder from step 3.  
        Requires approximately **573 GB of free space**.  
        **This must be on an internal SSD** for performance and stability.  

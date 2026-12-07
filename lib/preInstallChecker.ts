@@ -50,11 +50,11 @@ function buildRequirements(installGB: number, downloadGB: number): ModlistRequir
 }
 
 export const modlistRequirements: Record<ModlistSlug, ModlistRequirements> = {
-  joj: buildRequirements(579, 294),
-  tot: buildRequirements(428, 241),
-  hoh: buildRequirements(573, 293),
-  mom: buildRequirements(612, 297),
-  dod: buildRequirements(609, 298),
+  joj: buildRequirements(578, 294),
+  tot: buildRequirements(427, 240),
+  hoh: buildRequirements(573, 294),
+  mom: buildRequirements(611, 297),
+  dod: buildRequirements(610, 298),
   vov: buildRequirements(259, 166),
 };
 
