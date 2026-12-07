@@ -16,6 +16,42 @@ Save compatibility depends on **which number changes** between releases.
   Examples: `4.2.0 → 4.2.1`, `5.1.0 → 5.1.1`  
   Bug fixes, tuning, or minor adjustments. **Safe to update mid-save.**
 
+# JOJ 8.3.1 (Updated - 12.06.2026)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+[Improved Camera SE](https://www.nexusmods.com/skyrimspecialedition/mods/93962) - Nexus version, installed disabled to support the author. The 2.0 build the list runs now ships with the list, so it no longer needs a manual download. Thanks, [ArranzCNL](https://next.nexusmods.com/profile/ArranzCNL?gameId=1704)!  
+
+---
+
+## Updates
+
+[Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)  
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches: 
+   - NONE
+- Removed the following custom patches:
+   - NONE
+- Regenerated the following outputs:
+   - NONE
+
+---
+
 # JOJ 8.3.0 (Updated - 12.06.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
