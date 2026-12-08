@@ -47,7 +47,6 @@ NONE
 
 - Added/edited the following custom patches: 
    - `TOT - Patch of Faith 2.0.0.esp` - Bretons and Imperials now have 300 base carry weight like every other race, instead of 400 - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
-   - `SOS - Forms of Order` - the Arkaeus by Arkaeus Nord male preset updated to its new version - Thanks, Arkaeus!  
 - Removed the following custom patches:
    - NONE
 - Regenerated the following outputs:

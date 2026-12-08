@@ -46,7 +46,7 @@ NONE
 ## Tweaks
 
 - Added/edited the following custom patches: 
-   - `SOS - Forms of Order` - the Arkaeus by Arkaeus Nord male preset updated to its new version - Thanks, Arkaeus!  
+   - NONE
 - Removed the following custom patches:
    - NONE
 - Regenerated the following outputs:
