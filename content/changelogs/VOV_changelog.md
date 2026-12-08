@@ -31,7 +31,8 @@ NONE
 
 ## Updates
 
-NONE
+[Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)  
+[Screen Space Global Illumination (SSGI) - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/130375)  
 
 ---
 
