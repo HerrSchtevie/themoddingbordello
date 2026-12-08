@@ -47,6 +47,7 @@ NONE
    - `SOS - Improved Camera OStim Patch` - first person now switches to scene mode only for your own OStim scenes, so an NPC scene nearby no longer breaks your first person camera  
    - `JOJ - MCM and INI Settings\MCM\Config\` (Unslaad, Sacrosanct, Wyrmstooth, Dynamic Activation Key) - their MCM General pages show their settings again  
    - `JOJ - Patch of Order 3.3.3.esp` - Bretons and Imperials now have 300 base carry weight like every other race, instead of 400 - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
+   - `SOS - Forms of Order` - the Arkaeus by Arkaeus Nord male preset updated to its new version - Thanks, Arkaeus!  
 - Removed the following custom patches:
    - NONE
 - Regenerated the following outputs:

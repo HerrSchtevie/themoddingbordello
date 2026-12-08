@@ -46,6 +46,7 @@ NONE
 - Added/edited the following custom patches: 
    - `SOS - Improved Camera OStim Patch` - first person now switches to scene mode only for your own OStim scenes, so an NPC scene nearby no longer breaks your first person camera  
    - `HOH - MCM and INI Settings\MCM\config\` (Unslaad, Wyrmstooth, Dynamic Activation Key) - their MCM General pages show their settings again  
+   - `SOS - Forms of Order` - the Arkaeus by Arkaeus Nord male preset updated to its new version - Thanks, Arkaeus!  
 - Removed the following custom patches:
    - NONE
 - Regenerated the following outputs:
