@@ -16,6 +16,44 @@ Save compatibility depends on **which number changes** between releases.
   Examples: `4.2.0 → 4.2.1`, `5.1.0 → 5.1.1`  
   Bug fixes, tuning, or minor adjustments. **Safe to update mid-save.**
 
+# JOJ 8.3.3 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches: 
+   - `SOS - Improved Camera OStim Patch` - first person now switches to scene mode only for your own OStim scenes, so an NPC scene nearby no longer breaks your first person camera  
+   - `JOJ - MCM and INI Settings\MCM\Config\` (Unslaad, Sacrosanct, Wyrmstooth, Dynamic Activation Key) - their MCM General pages show their settings again  
+   - `JOJ - Patch of Order 3.3.3.esp` - Bretons and Imperials now have 300 base carry weight like every other race, instead of 400 - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
+- Removed the following custom patches:
+   - NONE
+- Regenerated the following outputs:
+   - NONE
+
+---
+
 # JOJ 8.3.2 (Updated - 12.07.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
