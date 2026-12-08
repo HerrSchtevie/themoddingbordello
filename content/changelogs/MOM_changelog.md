@@ -34,6 +34,7 @@ NONE
 [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)  
 [Screen Space Global Illumination (SSGI) - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/130375)  
 [Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303)  
+[Legacy of the Dragonborn Patches (Official)](https://www.nexusmods.com/skyrimspecialedition/mods/30980)  
 
 ---
 
@@ -47,6 +48,7 @@ NONE
 
 - Added/edited the following custom patches: 
    - `MOM - Patch of Love 1.0.0.esp` - Bretons and Imperials now have 300 base carry weight like every other race, instead of 400 - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
+   - `SOS - Forms of Order`  
 - Removed the following custom patches:
    - NONE
 - Regenerated the following outputs:

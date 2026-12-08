@@ -34,6 +34,7 @@ NONE
 [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)  
 [Screen Space Global Illumination (SSGI) - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/130375)  
 [Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303)  
+[Legacy of the Dragonborn Patches (Official)](https://www.nexusmods.com/skyrimspecialedition/mods/30980)  
 
 ---
 
@@ -46,7 +47,7 @@ NONE
 ## Tweaks
 
 - Added/edited the following custom patches: 
-   - NONE
+   - `SOS - Forms of Order`  
 - Removed the following custom patches:
    - NONE
 - Regenerated the following outputs:
