@@ -33,8 +33,10 @@ NONE
 
 [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)  
 [Screen Space Global Illumination (SSGI) - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/130375)  
+[Skylighting - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/139352)  
 [Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303)  
 [Legacy of the Dragonborn Patches (Official)](https://www.nexusmods.com/skyrimspecialedition/mods/30980)  
+[Improved Camera SE](https://www.nexusmods.com/skyrimspecialedition/mods/93962)  
 
 ---
 
@@ -47,11 +49,11 @@ NONE
 ## Tweaks
 
 - Added/edited the following custom patches: 
-   - `SOS - Improved Camera OStim Patch` - first person now switches to scene mode only for your own OStim scenes, so an NPC scene nearby no longer breaks your first person camera  
+   - `SOS - Improved Camera Sit Patch` - fixed the first person/third person switching issue while sitting  
    - `HOH - MCM and INI Settings\MCM\config\` (Unslaad, Wyrmstooth, Dynamic Activation Key) - their MCM General pages show their settings again  
    - `SOS - Forms of Order`  
 - Removed the following custom patches:
-   - NONE
+   - `SOS - Improved Camera OStim Patch`  
 - Regenerated the following outputs:
    - NONE
 

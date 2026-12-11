@@ -33,8 +33,10 @@ NONE
 
 [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)  
 [Screen Space Global Illumination (SSGI) - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/130375)  
+[Skylighting - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/139352)  
 [Magelight UI](https://www.nexusmods.com/skyrimspecialedition/mods/193303)  
 [Legacy of the Dragonborn Patches (Official)](https://www.nexusmods.com/skyrimspecialedition/mods/30980)  
+[Improved Camera SE](https://www.nexusmods.com/skyrimspecialedition/mods/93962)  
 
 ---
 
@@ -47,6 +49,7 @@ NONE
 ## Tweaks
 
 - Added/edited the following custom patches: 
+   - `SOS - Improved Camera Sit Patch` - fixed the first person/third person switching issue while sitting  
    - `MOM - Patch of Love 1.0.0.esp` - Bretons and Imperials now have 300 base carry weight like every other race, instead of 400 - Thanks, [Rynfri](https://www.nexusmods.com/profile/Rynfri?gameId=1704)!  
    - `SOS - Forms of Order`  
 - Removed the following custom patches:

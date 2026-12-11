@@ -33,6 +33,8 @@ NONE
 
 [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)  
 [Screen Space Global Illumination (SSGI) - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/130375)  
+[Skylighting - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/139352)  
+[Improved Camera SE](https://www.nexusmods.com/skyrimspecialedition/mods/93962)  
 
 ---
 
@@ -45,10 +47,10 @@ NONE
 ## Tweaks
 
 - Added/edited the following custom patches: 
-   - `SOS - Improved Camera OStim Patch` - first person now switches to scene mode only for your own OStim scenes, so an NPC scene nearby no longer breaks your first person camera  
+   - `SOS - Improved Camera Sit Patch` - fixed the first person/third person switching issue while sitting  
    - `VOV - MCM and INI Settings\MCM\Config\` (Dynamic Activation Key) - its MCM General page shows its settings again  
 - Removed the following custom patches:
-   - NONE
+   - `SOS - Improved Camera OStim Patch`  
 - Regenerated the following outputs:
    - NONE
 
