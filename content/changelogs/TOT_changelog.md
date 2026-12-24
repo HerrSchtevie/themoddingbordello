@@ -370,7 +370,6 @@ NONE
 
 - Added/edited the following custom patches: 
    - `SOS - Merged Patches FOMOD`
-   - `SOS - SDU Patches`  
 - Removed the following custom patches:
    - NONE
 - Regenerated the following outputs:
