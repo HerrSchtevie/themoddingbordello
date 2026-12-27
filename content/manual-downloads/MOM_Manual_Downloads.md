@@ -56,7 +56,7 @@ This page is kept up to date to ensure a **smooth, repeatable installation exper
 | Fade Tattoos Continued 2.1.0 | https://www.loverslab.com/files/file/27994-fade-tattoos-continued/?do=download |
 | Fill Her Up – Baka Edition | https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/?do=download&r=2169093&confirm=1&t=1&csrfKey=89b8a85d839376f1c9585389bbcc001b |
 | Fill Her Up – Voice Files | https://www.loverslab.com/files/file/42778-fill-her-up-voice-files/?do=download&r=2169997&confirm=1&t=1&csrfKey=a47e98d5ecab573c1cc91d4cc8292578 |
-| FlufyFox SLAL Pack – Creature 3.7 | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2197626 |
+| FlufyFox SLAL Pack – Creature 3.7 | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2203495 |
 | FlufyFox SLAL Pack – Human 3.6.2 | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2197627 |
 | FunnyBizness (v25) SLAL Pack by Shashankie v12.0 | https://www.loverslab.com/files/file/2702-funnybizness-v25-slal-pack-by-shashankie/?do=download&r=606546&confirm=1&t=1&csrfKey=affc63d29a4afbc12b171bbd4ce49aef |
 | I4 – Inventory Interface Information Injector (DD Patch v7) | https://www.loverslab.com/files/file/28593-inventory-interface-information-injector-i4-devious-devices-patch/?do=download |
