@@ -346,7 +346,7 @@ Controller support is fully integrated into VOV, but all related mods are **disa
 2. **Enable all of the following mods**:
    - `Gamepad++`
    - `Wheeler - Quick Action Wheel Of Skyrim`
-   - `Wheeler CTD-Fix`
+   - `WHEELER - Refined`
    - `Dragonborn - Wheeler Reskin`
    - `Dragonborn - Wheeler Reskin Edge UI Colors`
    - `Complete Controller Setup`
@@ -359,7 +359,7 @@ Controller support is fully integrated into VOV, but all related mods are **disa
 
 > Incorrect plugin group assignment can cause controller-related bugs or interface issues.
 
-Once enabled and properly sorted, you'll have full access to enhanced controller features including radial wheels, custom stances, and a gamepad-friendly UI.
+Once enabled and properly sorted, you'll have full access to enhanced controller features including radial wheels, a full button layout, and a gamepad-friendly UI. The button map is in the [SOS Controller Guide](/guides/sos-controller-guide).
 
 ---
 
